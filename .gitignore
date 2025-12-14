@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+data/diabetes_prediction_data.csv
+data/diabetes_clean.csv
+ 
